@@ -1,0 +1,48 @@
+---
+title: OPJZMProjSpr
+faculty: Fizyki i Informatyki Stosowanej
+groupN: "-" 
+# Numer zespołu [jeżeli dotyczy]
+teamN: "-" 
+subject: "Oddziaływanie Promieniowania Jonizującego z Materią"
+topic: "Źródła"
+labN: "-"
+lang: 'pl'
+number-sections: true
+format:
+  report-template-pdf: default
+author: gucio321
+date: last-modified
+---
+
+```{python}
+#| echo: false
+# Keep it here for: np (numpy), pd (pandas), plt (pyplot), ufloat (by uncertainties)
+{{< include "preimport.py" >}}
+```
+
+# Cele projektu
+
+Celem projektu jest zbadanie oddziaływania promieniowania emitowanego przez typowe źródła promieniotwórcze (alfa, beta, gamma i neutrony) z materią oraz zaprojektowanie osłony ograniczającej dawkę promieniowania.
+
+# Wykonanie projektu
+
+## Badanie promieniowania beta ze źródła Sr-90
+
+Zestawiono układ pomiarowy przedstawiony na [Rysunku @fig-sr-view].
+
+:::{#fig-sr-view layout-ncol=3}
+
+![Rzut 3D](images/sr-view-3d.png)
+
+![Rzut wzdłuż osi OZ](images/sr-view-z.png)
+
+![Rzut wzdłuż osi OX](images/sr-view-xy.png)
+
+Układ pomiarowy. Kolorem szary zaznaczono osłonę z aluminium, kolorem żółty zaznaczono tarczę z PMMA.
+Grubość osłony to $d_{sr}=1cm$.
+:::
+
+Następnie dokonano pomiaru energii zdeponowanej na tarczy. Wynik pomiaru przedstawia [@fig-sr-scoring-e]
+
+![Energia zdeponowana w przestrzeni walca](images/stront.png){#fig-sr-scoring-e}
