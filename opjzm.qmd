@@ -33,16 +33,36 @@ Zestawiono układ pomiarowy przedstawiony na [Rysunku @fig-sr-view].
 
 :::{#fig-sr-view layout-ncol=3}
 
-![Rzut 3D](images/sr-view-3d.png)
+![Rzut 3D](images/sr-view-3d.png){#fig-sr-3d}
 
-![Rzut wzdłuż osi OZ](images/sr-view-z.png)
+![Rzut wzdłuż osi OZ](images/sr-view-z.png){#fig-sr-z}
 
-![Rzut wzdłuż osi OX](images/sr-view-xy.png)
+![Rzut wzdłuż osi OX](images/sr-view-xy.png){#fig-sr-x}
 
 Układ pomiarowy. Kolorem szary zaznaczono osłonę z aluminium, kolorem żółty zaznaczono tarczę z PMMA.
 Grubość osłony to $d_{sr}=1cm$.
 :::
 
-Następnie dokonano pomiaru energii zdeponowanej na tarczy. Wynik pomiaru przedstawia [@fig-sr-scoring-e]
+Jako źródło wykorzystano izootop Strontu `Sr-90`. Źródło umieszczono w odległości 1cm od osłony jak pokazano na [Rysunku @fig-sr-x]
+
+Dokonano pomiaru energii zdeponowanej na tarczy. Wynik pomiaru przedstawia [@fig-sr-scoring-e]
 
 ![Energia zdeponowana w przestrzeni walca](images/stront.png){#fig-sr-scoring-e}
+
+## Badanie promieniowania gamma ze źródła Cezu
+
+Geometrie pomiaru przedstawia [Rysunek @fig-cs-geom].
+
+:::{#fig-cs-geom layout-ncol=3}
+
+![Rzut 3D](images/cs-view-3d.png)
+
+![Rzut w osi OX](images/cs-view-x.png)
+
+![Przekrój poprzeczny pojemnika ze źródłem](images/cs-view-x-zoom.png)
+
+Geometria pomiaru dawki od promianiowania gamma źródła Cs-137.
+Kolorem szarym zaznaczono osłonę ołowianą. Kolorem żółtym zaznaczono fantom wykonany z `ADTISUE`.
+:::
+
+Jako źródło użyto izotop cezu `Cs-137` emitujące promieniowanie gamma o energii $E_{Cs}=662 keV$.
