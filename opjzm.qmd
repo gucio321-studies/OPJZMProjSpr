@@ -45,13 +45,17 @@ Grubość osłony to $d_{sr}=1cm$.
 
 Jako źródło wykorzystano izootop Strontu `Sr-90`. Źródło umieszczono w odległości 1cm od osłony jak pokazano na [Rysunku @fig-sr-x]
 
-Dokonano pomiaru energii zdeponowanej na tarczy. Wynik pomiaru przedstawia [@fig-sr-scoring-e]
+Dokonano pomiaru energii zdeponowanej na tarczy.
+Następnie dane znormalizowano aby uzyskać gęstość mocy cieplnej $G = 1.60218\times 10^{-10}*E$.
+Wynik pomiaru przedstawia [@fig-sr-scoring-e].
 
-![Energia zdeponowana w przestrzeni walca](images/stront.png){#fig-sr-scoring-e}
+![Energia zdeponowana w przestrzeni walca. Osie OX i OY przedstawiają położenie przestrzenne (odpowiednio oś OZ i OY układu z [Rysunku @fig-sr-view]), skala kolorów określa gęstość mocy cieplnej.](images/stront.png){#fig-sr-scoring-e}
 
-## Badanie promieniowania gamma ze źródła Cezu
+## Badanie promieniowania gamma ze źródła Cezu {#sec-cs}
 
-Geometrie pomiaru przedstawia [Rysunek @fig-cs-geom].
+Źródło umieszczono w ołowianej kapsule z kolimatorem o kącie rozwarcia $20^\circ$.
+Fantoma w kształcie walca o promieniu $r=30cm$ umieszczono w odległości $d=60cm$ od środka ukłądu współrzędnych.
+Geometrie pomiaru przedstawia [@fig-cs-geom].
 
 :::{#fig-cs-geom layout-ncol=3}
 
@@ -65,4 +69,45 @@ Geometria pomiaru dawki od promianiowania gamma źródła Cs-137.
 Kolorem szarym zaznaczono osłonę ołowianą. Kolorem żółtym zaznaczono fantom wykonany z `ADTISUE`.
 :::
 
-Jako źródło użyto izotop cezu `Cs-137` emitujące promieniowanie gamma o energii $E_{Cs}=662 keV$.
+Jako źródło użyto izotop cezu `Cs-137` o aktywności $20 TBq$ emitujące promieniowanie gamma o energii $E_{Cs}=662 keV$.
+
+Rozważono dwa przypadki:
+
+- brak osłony
+- osłona ołowiana o grubości $2cm$ umieszczona w odległości $20cm$ od środka ukłądu współrzędnych.
+
+### Brak osłony
+
+Dokonano pomiaru energii zdeponowanej w obszarze fantoma.
+Wyniki przedstawia [@fig-cs-bo-e]
+
+![Energia zdeponowana w obszarze fantoma przy braku osłony](images/energia_bezcez.png){#fig-cs-bo-e}
+
+Zmierzono również moc dawki na obszarze fantoma, którą następnie znormalizowano wdług wzoru $R = 300 \times 10^{-9} \times d$ aby uzyskać moc równoważnika dawki.
+Wynik pomiaru przedstawia [@fig-cs-bo-r]
+
+![Moc równoważnika dawki bez osłony](images/Cez_bez.png){#fig-cs-bo-r}
+
+### Osłona ołowiana
+
+Wprowadzono osłonę ołowianą o której mowa w [Sekcji @sec-cs]
+
+Następnie dokonano analogicznie pomiarów energii zdeponowanej w obszarze fantoma ([@fig-cs-o-e]) oraz równoważnika dawki ([@fig-cs-o-r]).
+
+![Energia zdeponowana w obszarze fantoma z osłoną ołowianą o grubości 2cm](images/Energia_cez.png){#fig-cs-o-e}
+
+![Moc równoważnika dawki z osłoną ołowianą](images/Cez_z.png){#fig-cs-o-r}
+
+### Szacowanie dawek
+
+Oszacowano dawki promieniowania jonizującego otrzymane przez fantom w obu przypadkach.
+Wyniki obliczeń przedstawia [@tbl-cs-d].
+
+|   | Bez osłony | Z osłoną |
+|---|---|---|
+| Surowy wynik $\left[\frac{pSv}{primary}\right]$ | $3.52\times 10^{-5}$ | $2.6 \times 10^{-6}$ |
+| Całka śladu $\left[pSv \frac{cm^3}{primary}\right]$ | 17.9 | 1.32 |
+| Dawka $\dot{H}$ $\left[\frac{mSv}{h}\right]$ | 253.6 | 18.7 |
+
+: Wyznaczone wartości dawek otrzymanych przez fantoma. $\dot{H}$: współczynnik osłabienia tarczy $13.56\times$ (redukcja dawki o $92.6\%$) {#tbl-cs-d}
+
